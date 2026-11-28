@@ -1,5 +1,19 @@
 [
   {
+    "company": "Embo",
+    "description": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots.",
+    "sector": "Robotics/Hardware",
+    "stage": "Seed",
+    "amount_usd": 110000000,
+    "date": "2026-11-28",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+    "source_name": "the-decoder.com",
+    "evidence": "Robotics startup Embo raises $110 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Vero Security",
     "description": "Vero Security has raised $11 million in seed funding to help enterprises turn AI security policies into controls that operate while employees’ AI tools and agents are doing their work.",
     "sector": "Security",
@@ -51,6 +65,20 @@
     "source_url": "https://www.satelliteevolution.com/post/ramon-space-raises-124-million-series-b-leading-the-next-era-of-computing-in-orbit",
     "source_name": "www.satelliteevolution.com",
     "evidence": "Ramon.Space raises $124 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Payhawk",
+    "description": "Payhawk has raised additional funding in a Goldman Sach s-led round.",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "amount_usd": 280000000,
+    "date": "2026-11-18",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.crowdfundinsider.com/2026/11/323731-payhawk-raises-280-million-series-c-at-2-billion-valuation-led-by-goldman-sachs/",
+    "source_name": "www.crowdfundinsider.com",
+    "evidence": "Payhawk Raises $280 Million",
     "extraction": "heuristic"
   },
   {
