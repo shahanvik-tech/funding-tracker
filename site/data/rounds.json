@@ -14,6 +14,22 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Supertake",
+    "description": "6 of 6 outlets · 7 of 9 headlines analysed Mezha.net lève $20 millions Unite.AI raises $20 million in seed funding NEWS.am TECH raises $20 million See the headlines Supertake's $20 million seed round All matched headlines state that Supertake raised $20 million in seed funding, making the financing round the shared headline hook across the matched ",
+    "sector": "AI/ML",
+    "stage": "Seed",
+    "amount_usd": 20000000,
+    "date": "2026-11-24",
+    "lead_investors": [
+      "Adjacent"
+    ],
+    "other_investors": [],
+    "source_url": "https://newscord.org/article/supertake-raises-20-million-seed-funding-to-build-ai-agents-for-stock-portfolios--Story_20261123_Supertakeraises20Mto104e82dc",
+    "source_name": "newscord.org",
+    "evidence": "Supertake Raises $20 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Vero Security",
     "description": "Vero Security has raised $11 million in seed funding to help enterprises turn AI security policies into controls that operate while employees’ AI tools and agents are doing their work.",
     "sector": "Security",
@@ -287,6 +303,20 @@
     "extraction": "heuristic"
   },
   {
+    "company": "This startup",
+    "description": "This startup raised $20 million to keep AI agents in line with more AI agents. Read the pitch deck.",
+    "sector": "AI/ML",
+    "stage": "Unknown",
+    "amount_usd": 20000000,
+    "date": "2026-11-10",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.businessinsider.com/whitematter-startup-ai-agent-cybersecurity-funding-pitch-deck-2026-11",
+    "source_name": "www.businessinsider.com",
+    "evidence": "This startup raised $20 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Daylight",
     "description": "Daylight says revenue has grown more than 40-fold over the past year.",
     "sector": "Security",
@@ -300,6 +330,23 @@
     "source_url": "https://www.calcalistech.com/ctechnews/article/x8vrvo7dt",
     "source_name": "www.calcalistech.com",
     "evidence": "Israeli cyber startup Daylight raises $80 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Charta Health",
+    "description": "The $55 million funding round brings Charta Health's total funding to $85 million and is Charta's third round in less than two years.",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 55000000,
+    "date": "2026-11-10",
+    "lead_investors": [
+      "Insight Partners",
+      "Charta for Payers"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.prnewswire.com/news-releases/charta-health-raises-55-million-series-b-to-establish-a-shared-standard-of-accuracy-in-healthcare-billing-302934401.html",
+    "source_name": "PR Newswire",
+    "evidence": "Charta Health Raises $55 Million",
     "extraction": "heuristic"
   },
   {
