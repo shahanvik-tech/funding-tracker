@@ -1,5 +1,33 @@
 [
   {
+    "company": "Augment",
+    "description": "Augment raises $100M in series B funding Supply chain-focused AI platform will use latest funding round to accelerate growth and development of its agentic AI teammate, Augie.",
+    "sector": "AI/ML",
+    "stage": "Series B",
+    "amount_usd": 100000000,
+    "date": "2026-12-01",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+    "source_name": "www.dcvelocity.com",
+    "evidence": "Augment raises $100M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Riverlane",
+    "description": "Riverlane Raises $140 Million in Series D Funding",
+    "sector": "Other",
+    "stage": "Series D",
+    "amount_usd": 140000000,
+    "date": "2026-11-30",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+    "source_name": "thequantuminsider.com",
+    "evidence": "Riverlane Raises $140 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Embo",
     "description": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots.",
     "sector": "Robotics/Hardware",
@@ -98,6 +126,25 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Israeli startup",
+    "description": "Israeli startup Vero Security has raised $11 million in Seed funding to help enterprises enforce security policies across their growing use of AI.",
+    "sector": "Security",
+    "stage": "Seed",
+    "amount_usd": 11000000,
+    "date": "2026-11-18",
+    "lead_investors": [
+      "TLV Partners"
+    ],
+    "other_investors": [
+      "GTM Capital",
+      "Maple Capital"
+    ],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/skfvymoafl",
+    "source_name": "www.calcalistech.com",
+    "evidence": "Israeli startup raises $11 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Promise Robotics",
     "description": "Promise Robotics Raises $40 Million CAD Series B to Scale the Production Infrastructure Powering Homebuilding PR Newswire November 17, 2026 4 min read Round led by White Star Capital follows a multi-year agreement with America's largest homebuilder and the launch of Promise's first U.S.",
     "sector": "Robotics/Hardware",
@@ -115,6 +162,23 @@
     "source_url": "https://finance.yahoo.com/real-estate/articles/promise-robotics-raises-40-million-140500681.html",
     "source_name": "finance.yahoo.com",
     "evidence": "Promise Robotics Raises $40 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "ODAIA",
+    "description": "ODAIA , a Toronto-based artificial intelligence company specializing in predictive commercial intelligence for the pharmaceutical industry, has raised $15 million in Series C financing to expand its enterprise customer relationships and accelerate development of its AI-powered commercial intelligence platform.",
+    "sector": "Health/Bio",
+    "stage": "Series C",
+    "amount_usd": 15000000,
+    "date": "2026-11-17",
+    "lead_investors": [
+      "Monograph Capital",
+      "a U.S"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.citybiz.co/article/934685/odaia-raises-15-million-series-c-led-by-monograph-capital-to-expand-ai-platform-for-pharmaceutical-companies/",
+    "source_name": "www.citybiz.co",
+    "evidence": "ODAIA Raises $15 Million",
     "extraction": "heuristic"
   },
   {
@@ -178,6 +242,20 @@
     "source_name": "www.calcalistech.com",
     "evidence": "Corma raises $60 million",
     "extraction": "heuristic"
+  },
+  {
+    "company": "Blinktv Inc.",
+    "description": "Blinktv Inc. reported $2,500,000 sold in a US Form D private placement, based in Burbank, CA. Industry group: Business Services. The filing lists 1 investors already in the offering, without naming them.",
+    "sector": "Enterprise SaaS",
+    "stage": "Private placement",
+    "amount_usd": 2500000,
+    "date": "2026-11-16",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2167745/000216774526000001/0002167745-26-000001-index.html",
+    "source_name": "SEC EDGAR Form D",
+    "evidence": "Form D total amount sold $2,500,000; industry Business Services",
+    "extraction": "sec-form-d"
   },
   {
     "company": "Bharat Semi",
