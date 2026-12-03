@@ -1,30 +1,30 @@
 {
-  "last_run": "2026-12-02T05:52:54.991229+00:00",
-  "as_of": "2026-12-02",
-  "window_start": "2021-12-02",
-  "round_count": 780,
+  "last_run": "2026-12-03T10:19:45.522104+00:00",
+  "as_of": "2026-12-03",
+  "window_start": "2021-12-03",
+  "round_count": 786,
   "by_year": {
     "2021": 4,
     "2022": 81,
     "2023": 84,
     "2024": 103,
     "2025": 76,
-    "2026": 432
+    "2026": 438
   },
   "by_extraction": {
-    "heuristic": 672,
-    "sec-form-d": 108
+    "heuristic": 677,
+    "sec-form-d": 109
   },
   "counts_per_source": {
     "Crunchbase News": 238,
-    "SEC EDGAR Form D": 108,
-    "www.calcalistech.com": 62,
+    "SEC EDGAR Form D": 109,
+    "www.calcalistech.com": 63,
     "www.finsmes.com": 54,
+    "TechCrunch": 39,
     "PR Newswire": 39,
-    "TechCrunch": 38,
     "GlobeNewswire": 28,
-    "finance.yahoo.com": 25,
-    "www.citybiz.co": 16,
+    "finance.yahoo.com": 26,
+    "www.citybiz.co": 17,
     "latamlist.com": 10,
     "www.unite.ai": 9,
     "spacenews.com": 9,
@@ -45,7 +45,6 @@
     "www.techbuzznews.com": 3,
     "beautymatter.com": 3,
     "www.glossy.co": 3,
-    "www.hjnews.com": 2,
     "dallasinnovates.com": 2,
     "quantumcomputingreport.com": 2,
     "www.techstars.com": 2,
@@ -55,10 +54,12 @@
     "www.securityweek.com": 2,
     "www.grocerydive.com": 2,
     "www.dcvelocity.com": 1,
+    "www.wamda.com": 1,
     "the-decoder.com": 1,
     "www.satelliteevolution.com": 1,
     "www.crowdfundinsider.com": 1,
     "www.generalatlantic.com": 1,
+    "hedgeco.net": 1,
     "q-ctrl.com": 1,
     "www.automate.org": 1,
     "Fortune Term Sheet": 1,
@@ -67,6 +68,7 @@
     "www.law360.com": 1,
     "www.washingtontechnology.com": 1,
     "www.internationalaccountingbulletin.com": 1,
+    "www.hjnews.com": 1,
     "evertiq.com": 1,
     "proptechconnect.com": 1,
     "www.defensedaily.com": 1,
@@ -123,11 +125,11 @@
   },
   "collection_mode": "refresh",
   "error_summary": {
-    "count": 2,
+    "count": 3,
     "top": [
       [
         "403 Client Error: Forbidden for url: https://www",
-        2
+        3
       ]
     ]
   },

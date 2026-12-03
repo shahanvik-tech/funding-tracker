@@ -1,5 +1,38 @@
 [
   {
+    "company": "Legion Health",
+    "description": "Legion Health , an AI-enabled virtual psychiatric care provider, has raised $17 million in Series A funding led by Nava Ventures , with participation from Y Combinator, Alumni Ventures and existing investors.",
+    "sector": "Health/Bio",
+    "stage": "Series A",
+    "amount_usd": 17000000,
+    "date": "2026-12-02",
+    "lead_investors": [
+      "Nava Ventures"
+    ],
+    "other_investors": [
+      "Y Combinator",
+      "Alumni Ventures"
+    ],
+    "source_url": "https://www.citybiz.co/article/940549/legion-health-raises-17-million-series-a-plans-utah-ai-prescription-renewal-pilot/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Legion Health Raises $17 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Pure",
+    "description": "On Tuesday, the firm announced it was leading a $12.5 million investment in a startup called Pure , built to be a modern marketplace for precious metals.",
+    "sector": "Security",
+    "stage": "Unknown",
+    "amount_usd": 12500000,
+    "date": "2026-12-01",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+    "source_name": "TechCrunch",
+    "evidence": "Pure raises $12.5 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Augment",
     "description": "Augment raises $100M in series B funding Supply chain-focused AI platform will use latest funding round to accelerate growth and development of its agentic AI teammate, Augie.",
     "sector": "AI/ML",
@@ -11,6 +44,31 @@
     "source_url": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
     "source_name": "www.dcvelocity.com",
     "evidence": "Augment raises $100M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Ziina",
+    "description": "UAE-based fintech Ziina has raised $52 million in a Series B round co-led by US-based Altos Ventures and Spice Expeditions, with participation from Long Journey Ventures and existing investors Y Combinator, FJ Labs, Class 5 Global, MEVP, Oraseya Capital and JIMCO.",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "amount_usd": 52000000,
+    "date": "2026-11-30",
+    "lead_investors": [
+      "US-based Altos Ventures",
+      "Spice Expeditions"
+    ],
+    "other_investors": [
+      "Long Journey Ventures",
+      "Y Combinator",
+      "FJ Labs",
+      "Class 5 Global",
+      "MEVP",
+      "Oraseya Capital",
+      "JIMCO"
+    ],
+    "source_url": "https://www.wamda.com/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold",
+    "source_name": "www.wamda.com",
+    "evidence": "Ziina raises $52 million",
     "extraction": "heuristic"
   },
   {
@@ -42,6 +100,25 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Zipher",
+    "description": "Meir Orbach 15:00, 24.11.26 Zipher, a company developing a platform for the autonomous management of enterprise data infrastructure, has raised $45 million in a Series A funding round.",
+    "sector": "Security",
+    "stage": "Series A",
+    "amount_usd": 45000000,
+    "date": "2026-11-24",
+    "lead_investors": [
+      "Maor Investments",
+      "Glilot Capital"
+    ],
+    "other_investors": [
+      "TLV Partners"
+    ],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
+    "source_name": "www.calcalistech.com",
+    "evidence": "Israeli startup Zipher raises $45 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Supertake",
     "description": "6 of 6 outlets · 7 of 9 headlines analysed Mezha.net lève $20 millions Unite.AI raises $20 million in seed funding NEWS.am TECH raises $20 million See the headlines Supertake's $20 million seed round All matched headlines state that Supertake raised $20 million in seed funding, making the financing round the shared headline hook across the matched ",
     "sector": "AI/ML",
@@ -56,6 +133,34 @@
     "source_name": "newscord.org",
     "evidence": "Supertake Raises $20 Million",
     "extraction": "heuristic"
+  },
+  {
+    "company": "Avicena",
+    "description": "Pope brings technology and operations experience, including guiding multiple companies to successful exits, and will lead Avicena's next phase of product commercialization.",
+    "sector": "Climate/Energy",
+    "stage": "Series C",
+    "amount_usd": 100000000,
+    "date": "2026-11-24",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/avicena-raises-100-million-series-110000999.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "Avicena Raises $100 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Illiquid Solutions Group Inc.",
+    "description": "Illiquid Solutions Group Inc. reported $250,000 sold in a US Form D private placement, based in Morristown, NJ. Industry group: Business Services. The filing lists 1 investors already in the offering, without naming them.",
+    "sector": "Enterprise SaaS",
+    "stage": "Private placement",
+    "amount_usd": 250000,
+    "date": "2026-11-23",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2167877/000216787726000001/0002167877-26-000001-index.html",
+    "source_name": "SEC EDGAR Form D",
+    "evidence": "Form D total amount sold $250,000; industry Business Services",
+    "extraction": "sec-form-d"
   },
   {
     "company": "Vero Security",
@@ -300,6 +405,28 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Databento",
+    "description": "HedgeCo.Net — Databento, a market data platform used by quantitative trading firms, brokerages and asset managers, has raised a $100 million Series C at a $1.1 billion valuation.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Series C",
+    "amount_usd": 100000000,
+    "date": "2026-11-13",
+    "lead_investors": [
+      "Fifth Down Capital",
+      "an early investor"
+    ],
+    "other_investors": [
+      "nearly all existing investors",
+      "DRW Venture Capital",
+      "Tribe Capital",
+      "Hedosophia"
+    ],
+    "source_url": "https://hedgeco.net/news/11/2026/databento-raised-100-million-in-a-series-c-at-a-1-1-billion-valuation-led-by-fifth-down-capital.html",
+    "source_name": "hedgeco.net",
+    "evidence": "Databento Raised $100 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Q-CTRL",
     "description": "The oversubscribed round mints the newest quantum-sector unicorn and places Q-CTRL among the best-capitalized quantum firms in private markets.",
     "sector": "Defense/Space",
@@ -317,27 +444,6 @@
     "source_url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai",
     "source_name": "q-ctrl.com",
     "evidence": "Q-CTRL Secures US$290 Million",
-    "extraction": "heuristic"
-  },
-  {
-    "company": "Databento",
-    "description": "The market data platform for modern finance By Databento Inc.",
-    "sector": "Dev Tools/Infra",
-    "stage": "Series C",
-    "amount_usd": 100000000,
-    "date": "2026-11-12",
-    "lead_investors": [
-      "Fifth Down Capital",
-      "an early investor in Databento"
-    ],
-    "other_investors": [
-      "DRW Venture Capital",
-      "Tribe Capital",
-      "Hedosophia"
-    ],
-    "source_url": "https://www.hjnews.com/news/state/databento-raises-100-million-series-c-at-1-1-billion-valuation/article_3c96ffb9-fd58-5ce6-b535-ef849c02075b.amp.html",
-    "source_name": "www.hjnews.com",
-    "evidence": "Databento Raises $100 Million",
     "extraction": "heuristic"
   },
   {
