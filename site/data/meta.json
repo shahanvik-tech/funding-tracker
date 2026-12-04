@@ -1,41 +1,41 @@
 {
-  "last_run": "2026-12-03T10:19:45.522104+00:00",
-  "as_of": "2026-12-03",
-  "window_start": "2021-12-03",
-  "round_count": 786,
+  "last_run": "2026-12-04T17:04:39.814581+00:00",
+  "as_of": "2026-12-04",
+  "window_start": "2021-12-04",
+  "round_count": 794,
   "by_year": {
     "2021": 4,
     "2022": 81,
     "2023": 84,
     "2024": 103,
     "2025": 76,
-    "2026": 438
+    "2026": 446
   },
   "by_extraction": {
-    "heuristic": 677,
-    "sec-form-d": 109
+    "heuristic": 684,
+    "sec-form-d": 110
   },
   "counts_per_source": {
     "Crunchbase News": 238,
-    "SEC EDGAR Form D": 109,
+    "SEC EDGAR Form D": 110,
     "www.calcalistech.com": 63,
     "www.finsmes.com": 54,
-    "TechCrunch": 39,
+    "TechCrunch": 40,
     "PR Newswire": 39,
     "GlobeNewswire": 28,
-    "finance.yahoo.com": 26,
-    "www.citybiz.co": 17,
+    "finance.yahoo.com": 27,
+    "www.citybiz.co": 19,
     "latamlist.com": 10,
     "www.unite.ai": 9,
     "spacenews.com": 9,
     "thequantuminsider.com": 6,
+    "www.healthcareittoday.com": 5,
     "agfundernews.com": 5,
+    "www.fiercebiotech.com": 4,
     "newscord.org": 4,
     "www.businessinsider.com": 4,
-    "www.healthcareittoday.com": 4,
     "www.housingwire.com": 4,
     "www.foodbusinessnews.net": 3,
-    "www.fiercebiotech.com": 3,
     "labusinessjournal.com": 3,
     "www.adexchanger.com": 3,
     "www.tectonicdefense.com": 3,
@@ -53,6 +53,7 @@
     "www.satellitetoday.com": 2,
     "www.securityweek.com": 2,
     "www.grocerydive.com": 2,
+    "financialit.net": 1,
     "www.dcvelocity.com": 1,
     "www.wamda.com": 1,
     "the-decoder.com": 1,
@@ -125,11 +126,15 @@
   },
   "collection_mode": "refresh",
   "error_summary": {
-    "count": 3,
+    "count": 4,
     "top": [
       [
+        "401 Client Error: HTTP Forbidden for url: https:",
+        2
+      ],
+      [
         "403 Client Error: Forbidden for url: https://www",
-        3
+        2
       ]
     ]
   },

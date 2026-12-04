@@ -1,5 +1,61 @@
 [
   {
+    "company": "Baba",
+    "description": "Baba will use the funding to advance its AI research, serve more health plans and accelerate its value-based arrangements.",
+    "sector": "Health/Bio",
+    "stage": "Series A",
+    "amount_usd": 40000000,
+    "date": "2026-12-04",
+    "lead_investors": [
+      "FirstMark Capital"
+    ],
+    "other_investors": [
+      "CVS Health Ventures",
+      "Valtruis",
+      "returning investors General Catalyst",
+      "Genius Ventures",
+      "Ground Up Ventures"
+    ],
+    "source_url": "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/",
+    "source_name": "www.healthcareittoday.com",
+    "evidence": "Baba Raises $40 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "WarpWare",
+    "description": "WarpWare , a Denver-based spacecraft software and simulation technology company, has raised more than $3.5 million in seed funding led by FUSE , with participation from Alumni Ventures .",
+    "sector": "Defense/Space",
+    "stage": "Pre-seed",
+    "amount_usd": 3500000,
+    "date": "2026-12-02",
+    "lead_investors": [
+      "FUSE"
+    ],
+    "other_investors": [
+      "Alumni Ventures"
+    ],
+    "source_url": "https://www.citybiz.co/article/940620/warpware-raises-over-3-5-million-in-seed-funding-led-by-fuse/",
+    "source_name": "www.citybiz.co",
+    "evidence": "WarpWare Raises Over $3.5 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Outset",
+    "description": "Outset Raises $80 Million Series C to Bring Customer Understanding Into Every Decision PR Newswire Wed, December 2, 2026 at 6:00 AM PST 4 min read Led by Scale Venture Partners with strategic investments from customers Dropbox, Figma and HubSpot, the AI-native customer understanding platform has now raised $131 million in total funding SAN FRANCISC",
+    "sector": "AI/ML",
+    "stage": "Series C",
+    "amount_usd": 80000000,
+    "date": "2026-12-02",
+    "lead_investors": [
+      "Scale Venture Partners"
+    ],
+    "other_investors": [],
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/outset-raises-80-million-series-140000223.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "Outset Raises $80 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Legion Health",
     "description": "Legion Health , an AI-enabled virtual psychiatric care provider, has raised $17 million in Series A funding led by Nava Ventures , with participation from Y Combinator, Alumni Ventures and existing investors.",
     "sector": "Health/Bio",
@@ -19,6 +75,51 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Fierce Biotech Fundraising Tracker '26: CatalYm",
+    "description": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
+    "sector": "Health/Bio",
+    "stage": "Series C",
+    "amount_usd": 153000000,
+    "date": "2026-12-02",
+    "lead_investors": [
+      "a clinical-stage",
+      "oral",
+      "once-daily candidate for chronic metabolic",
+      "neurologic diseases"
+    ],
+    "other_investors": [
+      "RA Capital",
+      "UC Investments",
+      "Artis Ventures",
+      "OMX Ventures",
+      "Dolby Family Ventures",
+      "Bail Capital",
+      "Adage Capital Management",
+      "Hamilton Square Partners Management",
+      "Vestal Point Capital"
+    ],
+    "source_url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+    "source_name": "www.fiercebiotech.com",
+    "evidence": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Veridox",
+    "description": "Existing investor Outward VC also participated in the round, alongside new investors Seed X Liechtenstein and Haatch, bringing Veridox’s total funding raised to date to US$7.8m.",
+    "sector": "Security",
+    "stage": "Seed",
+    "amount_usd": 6500000,
+    "date": "2026-12-01",
+    "lead_investors": [
+      "NPIF II – PXN Equity Finance"
+    ],
+    "other_investors": [],
+    "source_url": "https://financialit.net/news/fundraising-news/veridox-raises-us65-million-seed-round-scale-its-ai-powered-fraud-prevention",
+    "source_name": "financialit.net",
+    "evidence": "Veridox Raises US$6.5 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Pure",
     "description": "On Tuesday, the firm announced it was leading a $12.5 million investment in a startup called Pure , built to be a modern marketplace for precious metals.",
     "sector": "Security",
@@ -30,6 +131,25 @@
     "source_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
     "source_name": "TechCrunch",
     "evidence": "Pure raises $12.5 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Petual",
+    "description": "Petual , a San Francisco-based artificial intelligence platform that automates internal audit control testing, has raised $25 million in Series A funding led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital and Cowboy Ventures.",
+    "sector": "AI/ML",
+    "stage": "Series A",
+    "amount_usd": 25000000,
+    "date": "2026-12-01",
+    "lead_investors": [
+      "ICONIQ"
+    ],
+    "other_investors": [
+      "Andreessen Horowitz",
+      "Cowboy Ventures"
+    ],
+    "source_url": "https://www.citybiz.co/article/940156/petual-raises-25-million-in-series-a-funding-led-by-iconiq/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Petual Raises $25 Million",
     "extraction": "heuristic"
   },
   {
@@ -135,6 +255,26 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Maple",
+    "description": "One startup called Maple , co-founded by a former Apple engineer who worked on privacy-preserving technologies, is taking a different approach with its AI app, where users’ data remains private — even from the company itself.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Series A",
+    "amount_usd": 5300000,
+    "date": "2026-11-24",
+    "lead_investors": [
+      "Epic Ventures"
+    ],
+    "other_investors": [
+      "Draper Associates",
+      "Planetary VC",
+      "Epoch VC"
+    ],
+    "source_url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+    "source_name": "TechCrunch",
+    "evidence": "Maple raises $5.3M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Avicena",
     "description": "Pope brings technology and operations experience, including guiding multiple companies to successful exits, and will lead Avicena's next phase of product commercialization.",
     "sector": "Climate/Energy",
@@ -160,6 +300,20 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/2167877/000216787726000001/0002167877-26-000001-index.html",
     "source_name": "SEC EDGAR Form D",
     "evidence": "Form D total amount sold $250,000; industry Business Services",
+    "extraction": "sec-form-d"
+  },
+  {
+    "company": "NanoClear Technologies, Inc.",
+    "description": "NanoClear Technologies, Inc. reported $7,088,133 sold in a US Form D private placement, based in Pasadena, CA. Industry group: Other Technology. The filing lists 23 investors already in the offering, without naming them.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Private placement",
+    "amount_usd": 7088133,
+    "date": "2026-11-20",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2168138/000216813826000002/0002168138-26-000002-index.html",
+    "source_name": "SEC EDGAR Form D",
+    "evidence": "Form D total amount sold $7,088,133; industry Other Technology",
     "extraction": "sec-form-d"
   },
   {
