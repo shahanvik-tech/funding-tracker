@@ -1,5 +1,24 @@
 [
   {
+    "company": "Quantized Technologies",
+    "description": "Calgary-based quantum networking developer Quantized Technologies Inc.",
+    "sector": "Robotics/Hardware",
+    "stage": "Seed",
+    "amount_usd": 5500000,
+    "date": "2026-12-05",
+    "lead_investors": [],
+    "other_investors": [
+      "BOSS Group",
+      "SaaS Ventures",
+      "Accelerate Fund IV (managed by Yaletown Partners )",
+      "QAI Ventures"
+    ],
+    "source_url": "https://quantumcomputingreport.com/quantized-technologies-raises-us5-5-million-seed-round-for-quantum-entanglement-networking-infrastructure/",
+    "source_name": "quantumcomputingreport.com",
+    "evidence": "Quantized Technologies Raises US$5.5 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Baba",
     "description": "Baba will use the funding to advance its AI research, serve more health plans and accelerate its value-based arrangements.",
     "sector": "Health/Bio",
@@ -22,6 +41,23 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Method Security",
+    "description": "Sam Jones, Sean Hacker, and Daniel Kelly Method Security , a cybersecurity technology company serving critical enterprises and government agencies, has raised $140 million in Series B financing led by Elad Gil and Thrive Capital .",
+    "sector": "Security",
+    "stage": "Series B",
+    "amount_usd": 140000000,
+    "date": "2026-12-03",
+    "lead_investors": [
+      "Elad Gil",
+      "Thrive Capital"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.citybiz.co/article/941356/method-security-raises-140-million-series-b-to-expand-ai-powered-cyber-defense/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Method Security Raises $140 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "WarpWare",
     "description": "WarpWare , a Denver-based spacecraft software and simulation technology company, has raised more than $3.5 million in seed funding led by FUSE , with participation from Alumni Ventures .",
     "sector": "Defense/Space",
@@ -37,6 +73,30 @@
     "source_url": "https://www.citybiz.co/article/940620/warpware-raises-over-3-5-million-in-seed-funding-led-by-fuse/",
     "source_name": "www.citybiz.co",
     "evidence": "WarpWare Raises Over $3.5 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Startup",
+    "description": "The New Orleans-based startup is a membership-based platform that provides ACA-compliant health insurance and wellness benefits.",
+    "sector": "Health/Bio",
+    "stage": "Seed",
+    "amount_usd": 3300000,
+    "date": "2026-12-02",
+    "lead_investors": [
+      "The Artemis Fund"
+    ],
+    "other_investors": [
+      "1834 Ventures",
+      "Emmeline Ventures",
+      "ResilienceVC",
+      "Symphonic Capital",
+      "Benson Capital",
+      "The Idea Village’s Momentum Fund",
+      "Boot64"
+    ],
+    "source_url": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
+    "source_name": "medcitynews.com",
+    "evidence": "Startup Raises $3.3M",
     "extraction": "heuristic"
   },
   {
@@ -303,6 +363,20 @@
     "extraction": "sec-form-d"
   },
   {
+    "company": "PacePoint Medical Inc.",
+    "description": "PacePoint Medical Inc. reported $5,820,000 sold in a US Form D private placement, based in Petaluma, CA. Industry group: Other Health Care. The filing lists 28 investors already in the offering, without naming them.",
+    "sector": "Health/Bio",
+    "stage": "Private placement",
+    "amount_usd": 5820000,
+    "date": "2026-11-20",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2168588/000216858826000001/0002168588-26-000001-index.html",
+    "source_name": "SEC EDGAR Form D",
+    "evidence": "Form D total amount sold $5,820,000; industry Other Health Care",
+    "extraction": "sec-form-d"
+  },
+  {
     "company": "NanoClear Technologies, Inc.",
     "description": "NanoClear Technologies, Inc. reported $7,088,133 sold in a US Form D private placement, based in Pasadena, CA. Industry group: Other Technology. The filing lists 23 investors already in the offering, without naming them.",
     "sector": "Dev Tools/Infra",
@@ -314,6 +388,20 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/2168138/000216813826000002/0002168138-26-000002-index.html",
     "source_name": "SEC EDGAR Form D",
     "evidence": "Form D total amount sold $7,088,133; industry Other Technology",
+    "extraction": "sec-form-d"
+  },
+  {
+    "company": "BigRiver Systems, Inc.",
+    "description": "BigRiver Systems, Inc. reported $2,000,000 sold in a US Form D private placement, based in Van Nuys, CA. Industry group: Other Health Care. The filing lists 1 investors already in the offering, without naming them.",
+    "sector": "Health/Bio",
+    "stage": "Private placement",
+    "amount_usd": 2000000,
+    "date": "2026-11-19",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2168683/000216868326000001/0002168683-26-000001-index.html",
+    "source_name": "SEC EDGAR Form D",
+    "evidence": "Form D total amount sold $2,000,000; industry Other Health Care",
     "extraction": "sec-form-d"
   },
   {

@@ -1,30 +1,30 @@
 {
-  "last_run": "2026-12-04T17:04:39.814581+00:00",
-  "as_of": "2026-12-04",
-  "window_start": "2021-12-04",
-  "round_count": 794,
+  "last_run": "2026-12-05T17:16:37.294103+00:00",
+  "as_of": "2026-12-05",
+  "window_start": "2021-12-05",
+  "round_count": 799,
   "by_year": {
     "2021": 4,
     "2022": 81,
     "2023": 84,
     "2024": 103,
     "2025": 76,
-    "2026": 446
+    "2026": 451
   },
   "by_extraction": {
-    "heuristic": 684,
-    "sec-form-d": 110
+    "heuristic": 687,
+    "sec-form-d": 112
   },
   "counts_per_source": {
     "Crunchbase News": 238,
-    "SEC EDGAR Form D": 110,
+    "SEC EDGAR Form D": 112,
     "www.calcalistech.com": 63,
     "www.finsmes.com": 54,
     "TechCrunch": 40,
     "PR Newswire": 39,
     "GlobeNewswire": 28,
     "finance.yahoo.com": 27,
-    "www.citybiz.co": 19,
+    "www.citybiz.co": 20,
     "latamlist.com": 10,
     "www.unite.ai": 9,
     "spacenews.com": 9,
@@ -35,6 +35,7 @@
     "newscord.org": 4,
     "www.businessinsider.com": 4,
     "www.housingwire.com": 4,
+    "quantumcomputingreport.com": 3,
     "www.foodbusinessnews.net": 3,
     "labusinessjournal.com": 3,
     "www.adexchanger.com": 3,
@@ -46,13 +47,13 @@
     "beautymatter.com": 3,
     "www.glossy.co": 3,
     "dallasinnovates.com": 2,
-    "quantumcomputingreport.com": 2,
     "www.techstars.com": 2,
     "fintech.global": 2,
     "www.saasrise.com": 2,
     "www.satellitetoday.com": 2,
     "www.securityweek.com": 2,
     "www.grocerydive.com": 2,
+    "medcitynews.com": 1,
     "financialit.net": 1,
     "www.dcvelocity.com": 1,
     "www.wamda.com": 1,
@@ -126,15 +127,23 @@
   },
   "collection_mode": "refresh",
   "error_summary": {
-    "count": 4,
+    "count": 8,
     "top": [
       [
-        "401 Client Error: HTTP Forbidden for url: https:",
-        2
+        "429 Client Error: Too Many Requests for url: htt",
+        3
       ],
       [
         "403 Client Error: Forbidden for url: https://www",
         2
+      ],
+      [
+        "Google resolution: 'NoneType' object is not subs",
+        2
+      ],
+      [
+        "401 Client Error: HTTP Forbidden for url: https:",
+        1
       ]
     ]
   },
