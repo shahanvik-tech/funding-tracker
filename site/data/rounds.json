@@ -19,6 +19,20 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Isomorph",
+    "description": "Isomorph Raises $3.5 Million Seed Round to Secure and Govern Employee-Built AI Apps and Agents",
+    "sector": "AI/ML",
+    "stage": "Seed",
+    "amount_usd": 3500000,
+    "date": "2026-12-04",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://aithority.com/machine-learning/isomorph-raises-3-5-million-seed-round-to-secure-and-govern-employee-built-ai-apps-and-agents/",
+    "source_name": "aithority.com",
+    "evidence": "Isomorph Raises $3.5 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Baba",
     "description": "Baba will use the funding to advance its AI research, serve more health plans and accelerate its value-based arrangements.",
     "sector": "Health/Bio",
@@ -38,6 +52,25 @@
     "source_url": "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/",
     "source_name": "www.healthcareittoday.com",
     "evidence": "Baba Raises $40 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Pangram",
+    "description": "Table Of Contents Image via Pangram Key Points Pangram will use its new funding to extend detection across text images and video.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Series A",
+    "amount_usd": 50000000,
+    "date": "2026-12-03",
+    "lead_investors": [],
+    "other_investors": [
+      "FirstMark",
+      "Menlo Ventures",
+      "Haystack",
+      "ScOp Venture Capital"
+    ],
+    "source_url": "https://www.securities.io/pangram-raises-50-million-series-a-at-250-million-valuation/",
+    "source_name": "www.securities.io",
+    "evidence": "Pangram Raises $50 Million",
     "extraction": "heuristic"
   },
   {
@@ -346,6 +379,22 @@
     "source_url": "https://finance.yahoo.com/technology/ai/articles/avicena-raises-100-million-series-110000999.html",
     "source_name": "finance.yahoo.com",
     "evidence": "Avicena Raises $100 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Marlowe",
+    "description": "Marlowe, a startup that is only six months old, has raised $277 million in a seed round at a $1.15 billion valuation, Bloomberg reported on November 23, 2026 .",
+    "sector": "Robotics/Hardware",
+    "stage": "Seed",
+    "amount_usd": 277000000,
+    "date": "2026-11-23",
+    "lead_investors": [
+      "one firm"
+    ],
+    "other_investors": [],
+    "source_url": "https://shattered.io/marlowe-raises-277-million-seed-1-15-billion-valuation-nvidia-alternatives/",
+    "source_name": "shattered.io",
+    "evidence": "Marlowe Raises $277M",
     "extraction": "heuristic"
   },
   {
