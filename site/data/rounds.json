@@ -1,5 +1,54 @@
 [
   {
+    "company": "QIZ Security",
+    "description": "One company well positioned to capitalize on the current moment of cyber anxiety is QIZ Security.",
+    "sector": "Security",
+    "stage": "Series A",
+    "amount_usd": 19000000,
+    "date": "2026-12-07",
+    "lead_investors": [
+      "the venture capital firm Team8"
+    ],
+    "other_investors": [
+      "like Bessemer Venture Partners",
+      "Merlin Ventures"
+    ],
+    "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source_name": "TechCrunch",
+    "evidence": "QIZ Security raises $19M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "QIZ",
+    "description": "What used to take 100 hours now takes just one hour.\" QIZ QIZ raises $19 million Series A as AI accelerates the race to replace vulnerable encryption The Israeli startup’s platform maps cryptographic assets across enterprise systems and helps security teams identify risks, enforce policies and replace vulnerable encryption methods.",
+    "sector": "Security",
+    "stage": "Series A",
+    "amount_usd": 19000000,
+    "date": "2026-12-07",
+    "lead_investors": [
+      "Team8"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/s10jyvelmg",
+    "source_name": "www.calcalistech.com",
+    "evidence": "QIZ raises $19 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Kora",
+    "description": "What used to take 100 hours now takes just one hour.\" Photo: Netanel Tobias Four months after founding, Israeli cyber startup Kora raises $20 million Seed with backing from Palo Alto, Wiz and CyberArk leaders The round includes investments from Nikesh Arora, Assaf Rappaport, Udi Mokady and Cyera co-founder Yotam Segev, alongside Team8 and Striker.",
+    "sector": "Security",
+    "stage": "Seed",
+    "amount_usd": 20000000,
+    "date": "2026-12-07",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/rj2ejmng7l",
+    "source_name": "www.calcalistech.com",
+    "evidence": "Four months after founding, Israeli cyber startup Kora raises $20 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Quantized Technologies",
     "description": "Calgary-based quantum networking developer Quantized Technologies Inc.",
     "sector": "Robotics/Hardware",
