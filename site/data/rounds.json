@@ -1,5 +1,115 @@
 [
   {
+    "company": "Reflexivity",
+    "description": "Reflexivity Raises $52 Million Series C Led by LSEG Reflexivity Tue, December 8, 2026 at 2:30 AM EST 3 min read Reflexivity Funding will accelerate product development and the scaling of Reflexivity's AI-powered investment research capabilities for financial institutions NEW YORK and LONDON, Dec.",
+    "sector": "AI/ML",
+    "stage": "Series C",
+    "amount_usd": 52000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "LSEG Reflexivity Tue",
+      "December 8",
+      "LONDON",
+      "Dec"
+    ],
+    "other_investors": [],
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/reflexivity-raises-52-million-series-073000167.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "Reflexivity Raises $52 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Opmed",
+    "description": "What used to take 100 hours now takes just one hour.\" Photo: David Garb Opmed raises $30 million Series B to bring AI agents into hospital operations The Israeli-founded company has expanded beyond operating-room scheduling into workforce planning, demand forecasting and resource allocation.",
+    "sector": "Security",
+    "stage": "Series B",
+    "amount_usd": 30000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "Viola Growth"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
+    "source_name": "www.calcalistech.com",
+    "evidence": "Opmed raises $30 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Burro",
+    "description": "Burro’s systems require no GPS, no WiFi and no changes to existing facility layouts, the company said.",
+    "sector": "Robotics/Hardware",
+    "stage": "Series C",
+    "amount_usd": 30000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "Capri Ventures",
+      "Catalyst Investors"
+    ],
+    "other_investors": [
+      "Capagro",
+      "Voyager Capital",
+      "as well as AT&T Ventures",
+      "other existing investors"
+    ],
+    "source_url": "https://www.greenhousemag.com/news/burro-ai-horticulture-autonomous-robots-artificial-intelligence-series-c-funding/",
+    "source_name": "www.greenhousemag.com",
+    "evidence": "Burro raises $30 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Atom Computing",
+    "description": "Industry News Atom Computing Expands Boulder Facilities with $200 Million Investment Mohib Ur Rehman December 3, 2026",
+    "sector": "Other",
+    "stage": "Series D",
+    "amount_usd": 355000000,
+    "date": "2026-12-08",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+    "source_name": "thequantuminsider.com",
+    "evidence": "Atom Computing Raises $355 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Apptor",
+    "description": "What used to take 100 hours now takes just one hour.\" Apptor Apptor raises $7 million to build AI agents that decide how brands interact with every customer The Israeli startup has raised $1.5 million in pre-Seed funding and a $5.5 million Seed round led by PICO Venture Partners, with participation from London-based Mosaic Ventures.",
+    "sector": "Security",
+    "stage": "Pre-seed",
+    "amount_usd": 7000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "PICO Venture Partners"
+    ],
+    "other_investors": [
+      "London-based Mosaic Ventures"
+    ],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/byytpbblxl",
+    "source_name": "www.calcalistech.com",
+    "evidence": "Apptor raises $7 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Advancing ag automation: Burro",
+    "description": "Advancing ag automation: Burro raises $30 million Series C round to scale tech",
+    "sector": "Robotics/Hardware",
+    "stage": "Series C",
+    "amount_usd": 30000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "Capri Ventures",
+      "Catalyst Investors"
+    ],
+    "other_investors": [
+      "Capagro",
+      "Voyager Capital",
+      "AT&T Ventures"
+    ],
+    "source_url": "https://www.agnavigator.com/Article/2026/12/08/robotics-company-burro-raises-30-million-in-series-c-round/",
+    "source_name": "www.agnavigator.com",
+    "evidence": "Advancing ag automation: Burro raises $30 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "QIZ Security",
     "description": "One company well positioned to capitalize on the current moment of cyber anxiety is QIZ Security.",
     "sector": "Security",
