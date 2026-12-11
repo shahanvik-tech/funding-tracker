@@ -1,5 +1,99 @@
 [
   {
+    "company": "REMATIQ",
+    "description": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation Photo caption: David Boutellier (Co-Founder & CEO) and Florian Scherer (Founder & CTO).",
+    "sector": "Health/Bio",
+    "stage": "Series A",
+    "amount_usd": 23000000,
+    "date": "2026-12-10",
+    "lead_investors": [
+      "Acton Capital",
+      "Karma Ventures"
+    ],
+    "other_investors": [
+      "Project A",
+      "Amino Collective",
+      "HelloWorld"
+    ],
+    "source_url": "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "REMATIQ Raises $23 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Charta Health",
+    "description": "Charta Health Raises $55 Million Series B to Establish a Shared Standard of Accuracy in Healthcare Billing Led by Insight Partners, the New Funding Will Support the Launch of Charta for Providers and Charta for Payers, Bringing One AI Standard to Both Sides of the Claim Charta Health , the AI medical chart review platform built for billing accuracy",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 55000000,
+    "date": "2026-12-10",
+    "lead_investors": [
+      "Insight Partners",
+      "Charta for Payers"
+    ],
+    "other_investors": [
+      "Sanofi Ventures",
+      "HealthX Ventures",
+      "Alumni Ventures",
+      "as well as existing investors Andreessen Horowitz (a16z)",
+      "F-Prime",
+      "Maverick Ventures",
+      "JAZZ Venture Partners"
+    ],
+    "source_url": "https://www.healthcareittoday.com/2026/12/10/charta-health-raises-55-million-series-b-zus-health-raises-33-million-in-series-b-funding/",
+    "source_name": "www.healthcareittoday.com",
+    "evidence": "Charta Health Raises $55 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Minds by Animoca Brands",
+    "description": "Minds by Animoca Brands raises US$5 million seed round to build portable user-owned AI agents - Animoca Brands",
+    "sector": "AI/ML",
+    "stage": "Seed",
+    "amount_usd": 5000000,
+    "date": "2026-12-09",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.animocabrands.com/announcement/minds-by-animoca-brands-raises-us-5-million-seed-round-to-build-portable-user-owned-ai-agents",
+    "source_name": "www.animocabrands.com",
+    "evidence": "Minds by Animoca Brands raises US$5 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Mexican fintech Clara",
+    "description": "Brazilian law firm Mattos Filho has helped German development finance institution DEG invest in Mexican fintech Clara as part of a US$65 million Series C funding round.",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "amount_usd": 65000000,
+    "date": "2026-12-09",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://latinlawyer.com/article/mexican-fintech-clara-raises-us65-million-in-series-c-investment",
+    "source_name": "latinlawyer.com",
+    "evidence": "Mexican fintech Clara raises US$65 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Kora Security",
+    "description": "Kora Security Raises $20 Million Seed Round for AI Cyber Defense By PYMNTS | December 8, 2026 | Listen to Article Listen Highlights Kora Security raised $20 million in seed funding, with investors including Palo Alto Networks CEO Nikesh Arora and CyberArk founder Udi Mokady.",
+    "sector": "Security",
+    "stage": "Seed",
+    "amount_usd": 20000000,
+    "date": "2026-12-09",
+    "lead_investors": [
+      "Team8",
+      "Striker Venture Partners"
+    ],
+    "other_investors": [
+      "Palo Alto Networks CEO Nikesh Arora",
+      "CyberArk founder Udi Mokady"
+    ],
+    "source_url": "https://www.pymnts.com/cybersecurity/2026/kora-security-raises-20-million-seed-round-for-ai-cyber-defense/",
+    "source_name": "www.pymnts.com",
+    "evidence": "Kora Security Raises $20 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Reflexivity",
     "description": "Reflexivity Raises $52 Million Series C Led by LSEG Reflexivity Tue, December 8, 2026 at 2:30 AM EST 3 min read Reflexivity Funding will accelerate product development and the scaling of Reflexivity's AI-powered investment research capabilities for financial institutions NEW YORK and LONDON, Dec.",
     "sector": "AI/ML",
@@ -32,6 +126,26 @@
     "source_url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
     "source_name": "www.calcalistech.com",
     "evidence": "Opmed raises $30 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Crystil",
+    "description": "Crystil Raises $6 Million in Seed Funding to Answer the AI Question Boards Are Now Asking: What Did It Earn?",
+    "sector": "Dev Tools/Infra",
+    "stage": "Seed",
+    "amount_usd": 6000000,
+    "date": "2026-12-08",
+    "lead_investors": [],
+    "other_investors": [
+      "Struck Capital",
+      "Accretion Capital",
+      "Dream Ventures",
+      "Service Provider Capital",
+      "CEO Godard Abel"
+    ],
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/crystil-raises-6-million-seed-140500461.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "Crystil Raises $6 Million",
     "extraction": "heuristic"
   },
   {
@@ -455,6 +569,26 @@
     "source_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
     "source_name": "thequantuminsider.com",
     "evidence": "Riverlane Raises $140 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Egypt’s Trella",
+    "description": "Egypt’s Trella raises $22 million pre-Series C led by Beltone VC and VKAV - Wamda",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "amount_usd": 22000000,
+    "date": "2026-11-29",
+    "lead_investors": [
+      "Beltone Venture Capital",
+      "Verod-Kepple Africa Ventures (VKAV)"
+    ],
+    "other_investors": [
+      "RAED Ventures",
+      "Maersk"
+    ],
+    "source_url": "https://www.wamda.com/2026/11/egypt-trella-raises-22-million-pre-series-c-led-beltone-vc-vkav",
+    "source_name": "www.wamda.com",
+    "evidence": "Egypt’s Trella raises $22 million",
     "extraction": "heuristic"
   },
   {
@@ -964,23 +1098,6 @@
     "source_url": "https://www.calcalistech.com/ctechnews/article/x8vrvo7dt",
     "source_name": "www.calcalistech.com",
     "evidence": "Israeli cyber startup Daylight raises $80 million",
-    "extraction": "heuristic"
-  },
-  {
-    "company": "Charta Health",
-    "description": "The $55 million funding round brings Charta Health's total funding to $85 million and is Charta's third round in less than two years.",
-    "sector": "Health/Bio",
-    "stage": "Series B",
-    "amount_usd": 55000000,
-    "date": "2026-11-10",
-    "lead_investors": [
-      "Insight Partners",
-      "Charta for Payers"
-    ],
-    "other_investors": [],
-    "source_url": "https://www.prnewswire.com/news-releases/charta-health-raises-55-million-series-b-to-establish-a-shared-standard-of-accuracy-in-healthcare-billing-302934401.html",
-    "source_name": "PR Newswire",
-    "evidence": "Charta Health Raises $55 Million",
     "extraction": "heuristic"
   },
   {
