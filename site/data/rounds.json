@@ -94,6 +94,28 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Amca",
+    "description": "This morning, new-age engineering and manufacturing company Amca (the artist formerly known as the Advanced Manufacturing Company of America) announced that it’s raised a $960M Series C to “build a new engineering system for solving America’s hardest production challenges.” In real terms?",
+    "sector": "Defense/Space",
+    "stage": "Series C",
+    "amount_usd": 960000000,
+    "date": "2026-12-09",
+    "lead_investors": [
+      "Andreessen Horowitz"
+    ],
+    "other_investors": [
+      "Lightspeed Venture Partners",
+      "Caffeinated Capital",
+      "Altimeter",
+      "Lux Capital",
+      "Construct Capital"
+    ],
+    "source_url": "https://www.tectonicdefense.com/amca-raises-960m-series-c/",
+    "source_name": "www.tectonicdefense.com",
+    "evidence": "Amca Raises $960M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Reflexivity",
     "description": "Reflexivity Raises $52 Million Series C Led by LSEG Reflexivity Tue, December 8, 2026 at 2:30 AM EST 3 min read Reflexivity Funding will accelerate product development and the scaling of Reflexivity's AI-powered investment research capabilities for financial institutions NEW YORK and LONDON, Dec.",
     "sector": "AI/ML",
