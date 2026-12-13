@@ -1,5 +1,25 @@
 [
   {
+    "company": "Runlayer",
+    "description": "Runlayer , an enterprise AI security and governance platform, has raised $90 million in Series B financing led by ICONIQ , with participation from Headline, Khosla Ventures and Felicis .",
+    "sector": "Security",
+    "stage": "Series B",
+    "amount_usd": 90000000,
+    "date": "2026-12-10",
+    "lead_investors": [
+      "ICONIQ"
+    ],
+    "other_investors": [
+      "Headline",
+      "Khosla Ventures",
+      "Felicis"
+    ],
+    "source_url": "https://www.citybiz.co/article/945195/runlayer-raises-90-million-in-series-b-financing-led-by-iconiq/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Runlayer Raises $90 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "REMATIQ",
     "description": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation Photo caption: David Boutellier (Co-Founder & CEO) and Florian Scherer (Founder & CTO).",
     "sector": "Health/Bio",
@@ -132,6 +152,26 @@
     "source_url": "https://finance.yahoo.com/technology/ai/articles/reflexivity-raises-52-million-series-073000167.html",
     "source_name": "finance.yahoo.com",
     "evidence": "Reflexivity Raises $52 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "PinkDx",
+    "description": "Hologic, Mountain Group Partners and Catalio Capital Management co-lead financing, underpinning mission to advance women's health and support the market launch of PinkDx's first endometrial cancer test More than 500 women invested personally in the round, reflecting growing passion for innovation and improvements in women's health SAN FRANCISCO , D",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 45000000,
+    "date": "2026-12-08",
+    "lead_investors": [
+      "Mountain Group Partners",
+      "Catalio Capital Management",
+      "a significant strategic investment by Hologic",
+      "Inc",
+      "a global leader in women's health"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html",
+    "source_name": "PR Newswire",
+    "evidence": "PinkDx Raises $45 Million",
     "extraction": "heuristic"
   },
   {
