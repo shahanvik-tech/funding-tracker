@@ -66,6 +66,20 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Ocean Atomics",
+    "description": "Bethesda-based nuclear startup Ocean Atomics secured $75 million in seed funding.",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 75000000,
+    "date": "2026-12-09",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://technical.ly/entrepreneurship/ocean-atomics-seed-funding-marine-nuclear-reactors-maryland-money-moves/",
+    "source_name": "technical.ly",
+    "evidence": "Ocean Atomics raises $75M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Minds by Animoca Brands",
     "description": "Minds by Animoca Brands raises US$5 million seed round to build portable user-owned AI agents - Animoca Brands",
     "sector": "AI/ML",
@@ -137,20 +151,22 @@
   },
   {
     "company": "Reflexivity",
-    "description": "Reflexivity Raises $52 Million Series C Led by LSEG Reflexivity Tue, December 8, 2026 at 2:30 AM EST 3 min read Reflexivity Funding will accelerate product development and the scaling of Reflexivity's AI-powered investment research capabilities for financial institutions NEW YORK and LONDON, Dec.",
+    "description": "Reflexivity Raises $52 Million Series C Led By LSEG Press Releases Published on December 8, 2026 Image: Depositphotos Sign up for our E-mail List and Get FREE Access to Exclusive Investment E-books and More!",
     "sector": "AI/ML",
     "stage": "Series C",
     "amount_usd": 52000000,
     "date": "2026-12-08",
     "lead_investors": [
-      "LSEG Reflexivity Tue",
+      "LSEG Press Releases Published on December 8",
+      "2026 Image: Depositphotos Sign up for our E-mail List",
+      "Get FREE Access to Exclusive Investment E-books",
       "December 8",
-      "LONDON",
-      "Dec"
+      "2026 — Reflexivity",
+      "the AI investment research engine for institutional investors"
     ],
     "other_investors": [],
-    "source_url": "https://finance.yahoo.com/technology/ai/articles/reflexivity-raises-52-million-series-073000167.html",
-    "source_name": "finance.yahoo.com",
+    "source_url": "https://hedgefundalpha.com/news/reflexivity-raises-52-million-series-c-led-by-lseg/",
+    "source_name": "hedgefundalpha.com",
     "evidence": "Reflexivity Raises $52 Million",
     "extraction": "heuristic"
   },
@@ -700,6 +716,20 @@
     "source_url": "https://newscord.org/article/supertake-raises-20-million-seed-funding-to-build-ai-agents-for-stock-portfolios--Story_20261123_Supertakeraises20Mto104e82dc",
     "source_name": "newscord.org",
     "evidence": "Supertake Raises $20 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "On the House",
+    "description": "Brisbane startup On the House has raised $5.5 million in a Series A to instal more of its ad-funded period product dispensers in public bathrooms.",
+    "sector": "Other",
+    "stage": "Series A",
+    "amount_usd": 5500000,
+    "date": "2026-11-24",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.startupdaily.net/topic/funding/free-period-products-startup-on-the-house-raises-5-5-million-series-a/",
+    "source_name": "www.startupdaily.net",
+    "evidence": "Free period products startup On the House raises $5.5 million",
     "extraction": "heuristic"
   },
   {
