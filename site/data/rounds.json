@@ -47,6 +47,22 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Data for Robots: LatentWorlds",
+    "description": "Data for Robots: LatentWorlds Raises $31 Million",
+    "sector": "Defense/Space",
+    "stage": "Seed",
+    "amount_usd": 31000000,
+    "date": "2026-12-11",
+    "lead_investors": [
+      "the venture capital firm Northzone"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.trendingtopics.eu/latentworlds-31-million-seed-physical-ai/",
+    "source_name": "www.trendingtopics.eu",
+    "evidence": "Data for Robots: LatentWorlds Raises $31 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Runlayer",
     "description": "Runlayer , an enterprise AI security and governance platform, has raised $90 million in Series B financing led by ICONIQ , with participation from Headline, Khosla Ventures and Felicis .",
     "sector": "Security",
@@ -186,6 +202,22 @@
     "source_url": "https://www.pymnts.com/cybersecurity/2026/kora-security-raises-20-million-seed-round-for-ai-cyber-defense/",
     "source_name": "www.pymnts.com",
     "evidence": "Kora Security Raises $20 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Exa",
+    "description": "Exa Labs , an early player in the growing cadre of startups building search capabilities for AI agents , has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Series D",
+    "amount_usd": 500000000,
+    "date": "2026-12-09",
+    "lead_investors": [
+      "Menlo Ventures"
+    ],
+    "other_investors": [],
+    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "source_name": "TechCrunch",
+    "evidence": "AI search startup Exa raises $500M",
     "extraction": "heuristic"
   },
   {
