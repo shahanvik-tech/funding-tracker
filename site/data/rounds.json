@@ -1,5 +1,52 @@
 [
   {
+    "company": "QuamCore",
+    "description": "Herzliya-based superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round led by Aleph , bringing its total capital raised since its 2022 founding to approximately $69 million ($63.6 million from private investors and $5.8 million in grants from the Israel Innovation Authority ).",
+    "sector": "Robotics/Hardware",
+    "stage": "Series A",
+    "amount_usd": 34000000,
+    "date": "2026-12-15",
+    "lead_investors": [
+      "Aleph"
+    ],
+    "other_investors": [],
+    "source_url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+    "source_name": "quantumcomputingreport.com",
+    "evidence": "QuamCore Raises $34 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Aurascape",
+    "description": "Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to over $100 million.",
+    "sector": "Security",
+    "stage": "Series B",
+    "amount_usd": 55000000,
+    "date": "2026-12-15",
+    "lead_investors": [
+      "Seligman Ventures",
+      "Mayfield"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+    "source_name": "www.securityweek.com",
+    "evidence": "Aurascape Raises $55 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "AI law firm Bonsai Legal",
+    "description": "AI law firm Bonsai Legal raises $2 million Seed round",
+    "sector": "Health/Bio",
+    "stage": "Series A",
+    "amount_usd": 2000000,
+    "date": "2026-12-15",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.startupdaily.net/topic/funding/ai-law-firm-bonsai-legal-raises-2-million-seed-round/",
+    "source_name": "www.startupdaily.net",
+    "evidence": "AI law firm Bonsai Legal raises $2 million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Runlayer",
     "description": "Runlayer , an enterprise AI security and governance platform, has raised $90 million in Series B financing led by ICONIQ , with participation from Headline, Khosla Ventures and Felicis .",
     "sector": "Security",
@@ -38,6 +85,20 @@
     "source_url": "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
     "source_name": "finance.yahoo.com",
     "evidence": "REMATIQ Raises $23 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Oolka",
+    "description": "Venture Capital Funding AI in Fintech FinTech WealthTech News Oolka raises $45m Series B to scale personal finance AI agent The Series B marks the fintech's second funding round of the year following its $14 million Series A in April.",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 45000000,
+    "date": "2026-12-10",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://www.fintechfutures.com/venture-capital-funding/oolka-raises-45m-series-b-to-scale-personal-finance-ai-agent",
+    "source_name": "www.fintechfutures.com",
+    "evidence": "Oolka raises $45m",
     "extraction": "heuristic"
   },
   {
@@ -14189,20 +14250,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1946952/000194695222000001/0001946952-22-000001-index.html",
     "source_name": "SEC EDGAR Form D",
     "evidence": "Form D total amount sold $3,000,000; industry Other Technology",
-    "extraction": "sec-form-d"
-  },
-  {
-    "company": "Cheaf Technologies Inc.",
-    "description": "Cheaf Technologies Inc. reported $3,499,962 sold in a US Form D private placement, based in Cdmx, O5. Industry group: Other Technology. The filing lists 43 investors already in the offering, without naming them.",
-    "sector": "Dev Tools/Infra",
-    "stage": "Private placement",
-    "amount_usd": 3499962,
-    "date": "2021-12-15",
-    "lead_investors": [],
-    "other_investors": [],
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1904933/000190493322000001/0001904933-22-000001-index.html",
-    "source_name": "SEC EDGAR Form D",
-    "evidence": "Form D total amount sold $3,499,962; industry Other Technology",
     "extraction": "sec-form-d"
   }
 ]
