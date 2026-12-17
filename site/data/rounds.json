@@ -47,6 +47,22 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Kara",
+    "description": "Y Combinator startup Kara is proving otherwise.",
+    "sector": "Defense/Space",
+    "stage": "Seed",
+    "amount_usd": 8199999,
+    "date": "2026-12-14",
+    "lead_investors": [
+      "Initialized Capital"
+    ],
+    "other_investors": [],
+    "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "source_name": "TechCrunch",
+    "evidence": "Kara raises $8.2M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Data for Robots: LatentWorlds",
     "description": "Data for Robots: LatentWorlds Raises $31 Million",
     "sector": "Defense/Space",
@@ -14268,20 +14284,6 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1904940/000190494022000001/0001904940-22-000001-index.html",
     "source_name": "SEC EDGAR Form D",
     "evidence": "Form D total amount sold $525,000; industry Manufacturing",
-    "extraction": "sec-form-d"
-  },
-  {
-    "company": "Worldspark Studios, Inc.",
-    "description": "Worldspark Studios, Inc. reported $3,000,000 sold in a US Form D private placement, based in West Hollywood, CA. Industry group: Other Technology. The filing lists 24 investors already in the offering, without naming them.",
-    "sector": "Dev Tools/Infra",
-    "stage": "Private placement",
-    "amount_usd": 3000000,
-    "date": "2021-12-16",
-    "lead_investors": [],
-    "other_investors": [],
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1946952/000194695222000001/0001946952-22-000001-index.html",
-    "source_name": "SEC EDGAR Form D",
-    "evidence": "Form D total amount sold $3,000,000; industry Other Technology",
     "extraction": "sec-form-d"
   }
 ]
