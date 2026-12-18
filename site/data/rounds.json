@@ -1,5 +1,49 @@
 [
   {
+    "company": "Crux",
+    "description": "“We have to build an extraordinary amount — trillions of dollars of infrastructure in order to meet rising power demand,” Alfred Johnson, co-founder and CEO of Crux , told TechCrunch.",
+    "sector": "Climate/Energy",
+    "stage": "Series C",
+    "amount_usd": 100000000,
+    "date": "2026-12-17",
+    "lead_investors": [
+      "G2 Venture Partners",
+      "the California State Teachers Retirement System (CalSTRS)"
+    ],
+    "other_investors": [
+      "Acrew Capital",
+      "Andreessen Horowitz",
+      "Ardent Venture Partners",
+      "Broadhaven Ventures",
+      "CIV",
+      "Liberty Mutual Strategic Ventures",
+      "Lowercarbon Capital",
+      "MassMutual Ventures",
+      "System Ventures",
+      "Three Cairns Group",
+      "The Westly Group",
+      "WovenEarth Ventures"
+    ],
+    "source_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+    "source_name": "TechCrunch",
+    "evidence": "Crux raises $100M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "PhiWorks",
+    "description": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+    "sector": "Other",
+    "stage": "Pre-seed",
+    "amount_usd": 2000000,
+    "date": "2026-12-16",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://thequantuminsider.com/2026/12/16/phiworks-raises-2-million-usd-in-pre-seed-round/",
+    "source_name": "thequantuminsider.com",
+    "evidence": "PhiWorks Raises $2 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "QuamCore",
     "description": "Herzliya-based superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round led by Aleph , bringing its total capital raised since its 2022 founding to approximately $69 million ($63.6 million from private investors and $5.8 million in grants from the Israel Innovation Authority ).",
     "sector": "Robotics/Hardware",

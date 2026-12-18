@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-17T15:09:27.403090+00:00",
-  "as_of": "2026-12-17",
-  "window_start": "2021-12-17",
-  "round_count": 827,
+  "last_run": "2026-12-18T15:05:18.555240+00:00",
+  "as_of": "2026-12-18",
+  "window_start": "2021-12-18",
+  "round_count": 829,
   "by_year": {
     "2021": 2,
     "2022": 81,
     "2023": 84,
     "2024": 103,
     "2025": 76,
-    "2026": 481
+    "2026": 483
   },
   "by_extraction": {
-    "heuristic": 717,
+    "heuristic": 719,
     "sec-form-d": 110
   },
   "counts_per_source": {
@@ -20,7 +20,7 @@
     "SEC EDGAR Form D": 110,
     "www.calcalistech.com": 67,
     "www.finsmes.com": 54,
-    "TechCrunch": 43,
+    "TechCrunch": 44,
     "PR Newswire": 39,
     "finance.yahoo.com": 29,
     "GlobeNewswire": 28,
@@ -28,7 +28,7 @@
     "latamlist.com": 10,
     "www.unite.ai": 9,
     "spacenews.com": 9,
-    "thequantuminsider.com": 7,
+    "thequantuminsider.com": 8,
     "www.healthcareittoday.com": 6,
     "agfundernews.com": 5,
     "quantumcomputingreport.com": 4,
@@ -147,7 +147,11 @@
       ],
       [
         "401 Client Error: HTTP Forbidden for url: https:",
-        2
+        1
+      ],
+      [
+        "HTTPSConnectionPool(host='www.trendingtopics.eu'",
+        1
       ]
     ]
   },
