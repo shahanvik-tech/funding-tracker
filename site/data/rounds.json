@@ -1,5 +1,42 @@
 [
   {
+    "company": "PhiWorks",
+    "description": "PhiWorks , a spin-out from the Centre for Quantum Software and Information at the University of Technology Sydney (UTS) , has closed a $2 million USD pre-seed funding round led by Ground State Ventures (formerly QDNL Participations).",
+    "sector": "Robotics/Hardware",
+    "stage": "Pre-seed",
+    "amount_usd": 2000000,
+    "date": "2026-12-19",
+    "lead_investors": [
+      "Ground State Ventures (formerly QDNL Participations)"
+    ],
+    "other_investors": [],
+    "source_url": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/",
+    "source_name": "quantumcomputingreport.com",
+    "evidence": "PhiWorks Raises $2 Million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Ellipsis Health",
+    "description": "Ellipsis Health, a voice artificial intelligence care management company, secured a $70 million series B funding round to continue building out its AI-driven clinical operating system.",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 70000000,
+    "date": "2026-12-17",
+    "lead_investors": [],
+    "other_investors": [
+      "Khosla Ventures",
+      "Greensands Equity",
+      "AME Cloud Ventures",
+      "E12",
+      "Mitsui",
+      "Nemours Children’s Hospital"
+    ],
+    "source_url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+    "source_name": "www.fiercehealthcare.com",
+    "evidence": "Ellipsis Health raises $70M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Crux",
     "description": "“We have to build an extraordinary amount — trillions of dollars of infrastructure in order to meet rising power demand,” Alfred Johnson, co-founder and CEO of Crux , told TechCrunch.",
     "sector": "Climate/Energy",
@@ -27,20 +64,6 @@
     "source_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
     "source_name": "TechCrunch",
     "evidence": "Crux raises $100M",
-    "extraction": "heuristic"
-  },
-  {
-    "company": "PhiWorks",
-    "description": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
-    "sector": "Other",
-    "stage": "Pre-seed",
-    "amount_usd": 2000000,
-    "date": "2026-12-16",
-    "lead_investors": [],
-    "other_investors": [],
-    "source_url": "https://thequantuminsider.com/2026/12/16/phiworks-raises-2-million-usd-in-pre-seed-round/",
-    "source_name": "thequantuminsider.com",
-    "evidence": "PhiWorks Raises $2 Million",
     "extraction": "heuristic"
   },
   {
@@ -399,6 +422,20 @@
     "source_url": "https://www.greenhousemag.com/news/burro-ai-horticulture-autonomous-robots-artificial-intelligence-series-c-funding/",
     "source_name": "www.greenhousemag.com",
     "evidence": "Burro raises $30 million",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Bites",
+    "description": "Bites , an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow.",
+    "sector": "AI/ML",
+    "stage": "Seed",
+    "amount_usd": 6000000,
+    "date": "2026-12-08",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "source_name": "TechCrunch",
+    "evidence": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
     "extraction": "heuristic"
   },
   {
