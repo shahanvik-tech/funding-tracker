@@ -67,6 +67,24 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Folio Photonics",
+    "description": "Folio Photonics , a Solon, Ohio-based materials science company developing next-generation optical data storage technology, has completed a $16 million Series A-2 financing round, bringing its total funding over the past 18 months to $30 million.",
+    "sector": "Climate/Energy",
+    "stage": "Series A",
+    "amount_usd": 16000000,
+    "date": "2026-12-16",
+    "lead_investors": [
+      "private funds managed by The O.H.I.O"
+    ],
+    "other_investors": [
+      "other investors"
+    ],
+    "source_url": "https://www.citybiz.co/article/948132/folio-photonics-raises-16-million-in-series-a-2-financing/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Folio Photonics Raises $16 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "QuamCore",
     "description": "Herzliya-based superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round led by Aleph , bringing its total capital raised since its 2022 founding to approximately $69 million ($63.6 million from private investors and $5.8 million in grants from the Israel Innovation Authority ).",
     "sector": "Robotics/Hardware",

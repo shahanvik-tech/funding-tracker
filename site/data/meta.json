@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-20T14:37:49.992885+00:00",
-  "as_of": "2026-12-20",
-  "window_start": "2021-12-20",
-  "round_count": 831,
+  "last_run": "2026-12-21T17:57:49.624515+00:00",
+  "as_of": "2026-12-21",
+  "window_start": "2021-12-21",
+  "round_count": 832,
   "by_year": {
     "2021": 2,
     "2022": 81,
     "2023": 84,
     "2024": 103,
     "2025": 76,
-    "2026": 485
+    "2026": 486
   },
   "by_extraction": {
-    "heuristic": 721,
+    "heuristic": 722,
     "sec-form-d": 110
   },
   "counts_per_source": {
@@ -24,7 +24,7 @@
     "PR Newswire": 39,
     "finance.yahoo.com": 29,
     "GlobeNewswire": 28,
-    "www.citybiz.co": 21,
+    "www.citybiz.co": 22,
     "latamlist.com": 10,
     "www.unite.ai": 9,
     "spacenews.com": 9,
