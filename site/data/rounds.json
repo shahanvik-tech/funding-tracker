@@ -306,6 +306,28 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Karta",
+    "description": "Miami-based fintech Karta , which offers a domestic, U.S.-issued credit card to wealthy folks with assets in America, is capitalizing on that need, and it appears to be doing so successfully.",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "amount_usd": 50000000,
+    "date": "2026-12-09",
+    "lead_investors": [
+      "Norwest"
+    ],
+    "other_investors": [
+      "Galaxy Ventures",
+      "Illuminate",
+      "Canary",
+      "F-Prime",
+      "VanEck"
+    ],
+    "source_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+    "source_name": "TechCrunch",
+    "evidence": "Karta raises $50M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Exa",
     "description": "Exa Labs , an early player in the growing cadre of startups building search capabilities for AI agents , has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday.",
     "sector": "Dev Tools/Infra",
