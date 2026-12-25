@@ -1,5 +1,38 @@
 [
   {
+    "company": "SuperDial",
+    "description": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams The Financing Will Scale SuperDial’s AI Platform, Powered by Payer Intelligence Developed Through 11 Million Payer Calls, and Advance its Vision of Direct Agent-to-Agent Communication Between Providers and Payers SuperDial , an AI platform for healthcare revenue cyc",
+    "sector": "Health/Bio",
+    "stage": "Series B",
+    "amount_usd": 38500000,
+    "date": "2026-12-24",
+    "lead_investors": [
+      "CVS Health Ventures",
+      "Salesforce"
+    ],
+    "other_investors": [
+      "SignalFire"
+    ],
+    "source_url": "https://www.healthcareittoday.com/2026/12/24/superdial-raises-38-5m-ellipsis-health-raises-70-million-series-b/",
+    "source_name": "www.healthcareittoday.com",
+    "evidence": "SuperDial Raises $38.5M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Earendil",
+    "description": "Earendil Raises $25 Million Seed Round to Scale Open-Source AI Agent Platform and Launches Pi Roam",
+    "sector": "Dev Tools/Infra",
+    "stage": "Seed",
+    "amount_usd": 25000000,
+    "date": "2026-12-23",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://aithority.com/machine-learning/earendil-raises-25-million-seed-round-to-scale-open-source-ai-agent-platform-and-launches-pi-roam/",
+    "source_name": "aithority.com",
+    "evidence": "Earendil Raises $25 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "PhiWorks",
     "description": "PhiWorks , a spin-out from the Centre for Quantum Software and Information at the University of Technology Sydney (UTS) , has closed a $2 million USD pre-seed funding round led by Ground State Ventures (formerly QDNL Participations).",
     "sector": "Robotics/Hardware",
