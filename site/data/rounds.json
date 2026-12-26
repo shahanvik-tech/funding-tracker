@@ -197,6 +197,28 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Slip Robotics",
+    "description": "Slip Robotics , an Atlanta-based developer of autonomous industrial material-handling robots, has raised $60 million in Series C financing led by Event Horizon Capital, bringing its total capital raised to $105 million.",
+    "sector": "Robotics/Hardware",
+    "stage": "Series C",
+    "amount_usd": 60000000,
+    "date": "2026-12-10",
+    "lead_investors": [
+      "Event Horizon Capital"
+    ],
+    "other_investors": [
+      "Eve Atlas",
+      "DCVC",
+      "Tech Square Ventures",
+      "Hyde Park Venture Partners",
+      "Overline VC"
+    ],
+    "source_url": "https://www.citybiz.co/article/945234/slip-robotics-raises-60-million-in-series-c-financing-led-by-event-horizon-capital/",
+    "source_name": "www.citybiz.co",
+    "evidence": "Slip Robotics Raises $60 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Runlayer",
     "description": "Runlayer , an enterprise AI security and governance platform, has raised $90 million in Series B financing led by ICONIQ , with participation from Headline, Khosla Ventures and Felicis .",
     "sector": "Security",
@@ -239,16 +261,18 @@
   },
   {
     "company": "Oolka",
-    "description": "Venture Capital Funding AI in Fintech FinTech WealthTech News Oolka raises $45m Series B to scale personal finance AI agent The Series B marks the fintech's second funding round of the year following its $14 million Series A in April.",
+    "description": "Oolka, a fintech startup building an AI-powered personal finance agent called Dhruva, announced a $45 million Series B on December 10, 2026.",
     "sector": "Health/Bio",
     "stage": "Series B",
     "amount_usd": 45000000,
     "date": "2026-12-10",
-    "lead_investors": [],
+    "lead_investors": [
+      "Bessemer Venture Partners"
+    ],
     "other_investors": [],
-    "source_url": "https://www.fintechfutures.com/venture-capital-funding/oolka-raises-45m-series-b-to-scale-personal-finance-ai-agent",
-    "source_name": "www.fintechfutures.com",
-    "evidence": "Oolka raises $45m",
+    "source_url": "https://shattered.io/oolka-45-million-series-b-curium-9-million-seed-startup-news-dec-10/",
+    "source_name": "shattered.io",
+    "evidence": "Oolka Raises $45M",
     "extraction": "heuristic"
   },
   {
