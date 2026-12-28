@@ -134,6 +134,20 @@
     "extraction": "heuristic"
   },
   {
+    "company": "Freebuff",
+    "description": "Freebuff , a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools.",
+    "sector": "Dev Tools/Infra",
+    "stage": "Unknown",
+    "amount_usd": 15000000,
+    "date": "2026-12-15",
+    "lead_investors": [],
+    "other_investors": [],
+    "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source_name": "TechCrunch",
+    "evidence": "Freebuff raises $15M",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Aurascape",
     "description": "Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to over $100 million.",
     "sector": "Security",
@@ -273,6 +287,23 @@
     "source_url": "https://shattered.io/oolka-45-million-series-b-curium-9-million-seed-startup-news-dec-10/",
     "source_name": "shattered.io",
     "evidence": "Oolka Raises $45M",
+    "extraction": "heuristic"
+  },
+  {
+    "company": "Conduct",
+    "description": "Table Of Contents Image via Conduct Key Points Conduct raised $100 million at a $1.35 billion valuation less than six months after its… View more Conduct raised $100 million at a $1.35 billion valuation less than six months after its Series A.",
+    "sector": "AI/ML",
+    "stage": "Series B",
+    "amount_usd": 100000000,
+    "date": "2026-12-10",
+    "lead_investors": [
+      "Index Ventures",
+      "ICONIQ"
+    ],
+    "other_investors": [],
+    "source_url": "https://www.securities.io/conduct-raises-100-million-series-b-at-1-35-billion-valuation/",
+    "source_name": "www.securities.io",
+    "evidence": "Conduct Raises $100 Million",
     "extraction": "heuristic"
   },
   {
