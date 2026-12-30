@@ -216,6 +216,26 @@
     "extraction": "heuristic"
   },
   {
+    "company": "AI Clearing",
+    "description": "AI Clearing Raises $32 Million Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout AI Clearing December 15, 2026 4 min read AI Clearing AUSTIN, Texas, Dec.",
+    "sector": "Defense/Space",
+    "stage": "Series B",
+    "amount_usd": 32000000,
+    "date": "2026-12-15",
+    "lead_investors": [],
+    "other_investors": [
+      "Prudence",
+      "joiners Vinci VC",
+      "ORLEN VC",
+      "Movens",
+      "A&R Investments Limited"
+    ],
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-clearing-raises-32-million-150000692.html",
+    "source_name": "finance.yahoo.com",
+    "evidence": "AI Clearing Raises $32 Million",
+    "extraction": "heuristic"
+  },
+  {
     "company": "Kara",
     "description": "Y Combinator startup Kara is proving otherwise.",
     "sector": "Defense/Space",
